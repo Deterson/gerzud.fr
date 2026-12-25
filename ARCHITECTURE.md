@@ -9,7 +9,7 @@ dépôt.
 |---|---|---|---|
 | `gerzud.fr`, `www.gerzud.fr` | `gerzud.fr` | `S:\projets\gerzud.fr` | GitHub Pages |
 | `increyable.gerzud.fr` | `increyable` | `S:\projets\increyable` | GitHub Pages |
-| `orapa.gerzud.fr` | `Orapa-training` | `S:\projets\Orapa-training` | GitHub Pages + Supabase |
+| `orapa.gerzud.fr` (DNS prêt, pas encore attribué au dépôt : ajouter d’abord l’adresse aux Redirect URLs de Supabase) | `Orapa-training` | `S:\projets\Orapa-training` | GitHub Pages + Supabase |
 | `eclipsone.gerzud.fr` (prévu) | à créer | | à décider |
 | `tiles.gerzud.fr` (prévu) | à créer | | à décider |
 
