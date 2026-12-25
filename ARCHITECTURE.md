@@ -10,7 +10,7 @@ dépôt.
 | `gerzud.fr`, `www.gerzud.fr` | `gerzud.fr` | `S:\projets\gerzud.fr` | GitHub Pages |
 | `increyable.gerzud.fr` | `increyable` | `S:\projets\increyable` | GitHub Pages |
 | `orapa.gerzud.fr` | `Orapa-training` | `S:\projets\Orapa-training` | GitHub Pages + Supabase |
-| `eclipule.gerzud.fr` (prévu) | à créer | | à décider |
+| `eclipsone.gerzud.fr` (prévu) | à créer | | à décider |
 | `tiles.gerzud.fr` (prévu) | à créer | | à décider |
 
 GuessChess (`guesschess.fr`, Raspberry Pi) est à part : ni sous-domaine, ni lien depuis la vitrine.
