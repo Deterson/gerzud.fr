@@ -9,7 +9,7 @@ dépôt.
 |---|---|---|---|
 | `gerzud.fr`, `www.gerzud.fr` | `gerzud.fr` | `S:\projets\gerzud.fr` | GitHub Pages |
 | `increyable.gerzud.fr` | `increyable` | `S:\projets\increyable` | GitHub Pages |
-| `orapa.gerzud.fr` (DNS prêt, pas encore attribué au dépôt : ajouter d’abord l’adresse aux Redirect URLs de Supabase) | `Orapa-training` | `S:\projets\Orapa-training` | GitHub Pages + Supabase |
+| `orapa.gerzud.fr` | `Orapa-training` | `S:\projets\Orapa-training` | GitHub Pages + Supabase |
 | `eclipsone.gerzud.fr` (prévu) | à créer | | à décider |
 | `tiles.gerzud.fr` (prévu) | à créer | | à décider |
 
@@ -56,3 +56,15 @@ Zone `gerzud.fr` chez OVH.
    ```markdown
    Domaine, hébergement ou lien avec la vitrine : lire `../gerzud.fr/ARCHITECTURE.md` (https://github.com/Deterson/gerzud.fr/blob/main/ARCHITECTURE.md).
    ```
+
+## Consoles
+
+| Service | Accès |
+|---|---|
+| GitHub (dépôts, Pages, domaine d'un dépôt) | `gh`, déjà connecté |
+| GitHub (domaine vérifié) | navigateur intégré : https://github.com/settings/pages |
+| OVH (zone DNS) | navigateur intégré : https://console.eu.ovhcloud.com/#/web-cloud/domains/general/gerzud.fr/zone, « Vue texte » |
+| Supabase (adresses de connexion d'Orapa) | navigateur intégré : Authentication → URL Configuration du projet `orapa-training` |
+
+Le navigateur intégré garde les connexions d'une session à l'autre. Si une page demande de se reconnecter, c'est au
+propriétaire de le faire : ne jamais saisir ni enregistrer un mot de passe ou un jeton.
