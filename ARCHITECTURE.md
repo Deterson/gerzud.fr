@@ -66,5 +66,5 @@ Zone `gerzud.fr` chez OVH.
 | OVH (zone DNS) | navigateur intégré : https://console.eu.ovhcloud.com/#/web-cloud/domains/general/gerzud.fr/zone, « Vue texte » |
 | Supabase (adresses de connexion d'Orapa) | navigateur intégré : Authentication → URL Configuration du projet `orapa-training` |
 
-Le navigateur intégré garde les connexions d'une session à l'autre. Si une page demande de se reconnecter, c'est au
+Le navigateur intégré garde les connexions d'une session à l'autre (menu ⋯ → « Keep cookies »). Si une page demande de se reconnecter, c'est au
 propriétaire de le faire : ne jamais saisir ni enregistrer un mot de passe ou un jeton.
